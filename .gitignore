@@ -1,0 +1,23 @@
+build/
+.gradle/
+.idea/
+*.p12
+*.jks
+*.keystore
+local.properties
+ui-*.png
+
+# Machine settings, private credentials and local models
+.env
+.env.*
+*.key
+*.pfx
+*.pkcs12
+key.properties
+keystore.properties
+*.gcode
+*.3mf
+*.stl
+*.log
+*.idsig
+*.iml
